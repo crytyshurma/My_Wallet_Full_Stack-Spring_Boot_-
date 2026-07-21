@@ -14,6 +14,14 @@
 
 ---
 
+## 📸 Application Demo
+
+<p align="center">
+  <img src="screenshots/dashboard.png" alt="Expense Tracker Dashboard" width="1000">
+</p>
+
+---
+
 # ✨ Features
 
 ## 🔐 Authentication & Security
